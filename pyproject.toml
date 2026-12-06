@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clamm-position-check"
+version = "0.1.0"
+description = "Offline integer-math checker for Uniswap-v3-style concentrated-liquidity position snapshots covering ticks, prices, amounts, and fee growth."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["clamm", "uniswap-v3", "concentrated-liquidity", "tick-math", "defi", "fixed-point", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+clamm-position-check = "clamm_position_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/clamm-position-check"
+Repository = "https://github.com/bde-labs/clamm-position-check"
+Issues = "https://github.com/bde-labs/clamm-position-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["clamm_position_check*"]

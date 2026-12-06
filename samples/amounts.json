@@ -1,0 +1,79 @@
+{
+  "snapshots": [
+    {
+      "id": "tick0-add",
+      "fee": 3000,
+      "tick_spacing": 60,
+      "sqrt_price_x96": "79228162514264337593543950336",
+      "tick": 0,
+      "tick_lower": -600,
+      "tick_upper": 600,
+      "liquidity": "1000000000000000000",
+      "amounts": {
+        "direction": "add",
+        "amount0": "29553010879137170",
+        "amount1": "29553010879137170"
+      }
+    },
+    {
+      "id": "tick0-remove",
+      "fee": 3000,
+      "tick_spacing": 60,
+      "sqrt_price_x96": "79228162514264337593543950336",
+      "tick": 0,
+      "tick_lower": -600,
+      "tick_upper": 600,
+      "liquidity": "1000000000000000000",
+      "amounts": {
+        "direction": "remove",
+        "amount0": "29553010879137169",
+        "amount1": "29553010879137169"
+      }
+    },
+    {
+      "id": "tick0-wrong",
+      "fee": 3000,
+      "tick_spacing": 60,
+      "sqrt_price_x96": "79228162514264337593543950336",
+      "tick": 0,
+      "tick_lower": -600,
+      "tick_upper": 600,
+      "liquidity": "1000000000000000000",
+      "amounts": {
+        "direction": "remove",
+        "amount0": "29553010879137170",
+        "amount1": "29553010879137170"
+      }
+    },
+    {
+      "id": "below-add",
+      "fee": 3000,
+      "tick_spacing": 60,
+      "sqrt_price_x96": "76503276715600749845964258069",
+      "tick": -700,
+      "tick_lower": -600,
+      "tick_upper": 600,
+      "liquidity": "1000000000000000000",
+      "amounts": {
+        "direction": "add",
+        "amount0": "60005999255049927",
+        "amount1": "0"
+      }
+    },
+    {
+      "id": "above-remove",
+      "fee": 3000,
+      "tick_spacing": 60,
+      "sqrt_price_x96": "82050103013517558678454668895",
+      "tick": 700,
+      "tick_lower": -600,
+      "tick_upper": 600,
+      "liquidity": "1000000000000000000",
+      "amounts": {
+        "direction": "remove",
+        "amount0": "0",
+        "amount1": "60005999255049926"
+      }
+    }
+  ]
+}
